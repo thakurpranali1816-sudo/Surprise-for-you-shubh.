@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>OMG YOU SAID YES 💖</title>
+
+<style>
+body {
+    background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-y: auto;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    max-width: 650px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+h1 {
+    color: #ff2e63;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #444;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* hearts animation */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    color: #ff2e63;
+    font-size: 22px;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-110vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>OMG you said yesss 🥳</h1>
+    <p><strong>Thank you for making my day, bubu ❣️❣️</strong></p>
+
+    <p>
+        Happy Valentine’s Day, <strong>Shubhhhhhhh! ❤️</strong><br><br>
+
+        Six years of putting up with me deserves a trophy 😅,<br>
+        but for now, you’ll just have to settle for my eternal love<br>
+        (and maybe some dessert 🍰).<br><br>
+
+        You’re the best decision I ever made. 🫂<br>
+        I’m so lucky you’re mine. 💖<br><br>
+
+        <strong>I LOVE YOU SO MUCH MY CUTUUU ❣️</strong>
+    </p>
+</div>
+
+<script>
+setInterval(() => {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 6000);
+}, 400);
+</script>
+
+</body>
+</html>
